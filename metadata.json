@@ -1,0 +1,6 @@
+{
+  "name": "Year-in-Review Analyst – Standard Edition",
+  "description": "Rule-based annual document analyst that processes real PDF, TXT, CSV, XLSX, and DOCX files into structured yearly summaries, monthly charts, and downloadable PDF reports without GenAI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
